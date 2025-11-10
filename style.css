@@ -1,0 +1,226 @@
+
+*{
+    padding:0;
+    margin:0;
+}
+body{
+    width: 99%;
+    height: 97%;
+    background-image: url('file:///C:/Users/AMEY%20PASHTE/Desktop/Restaurant%20website/Background3.png.jpg');
+    background-size: cover;
+    
+    }
+    .top{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        height: 80px;
+        align-items: center;
+        padding: 0px 40px;
+        background-color: rgba(255, 255, 255, 0.75);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+.logo{
+    font-size: 30px;
+    color: black;
+}
+.nav{
+    position: relative;
+    left: -180px;
+cursor: pointer;
+}
+a{
+    padding: 5px 15px;
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(159, 156, 156);
+    text-decoration: underline;
+    text-underline-position:under;
+
+}
+.search{
+    font-size: 25px;
+    cursor: pointer;
+}
+.search i{
+    padding: 5px 20px;
+}
+/**************heading*********************/
+.heading{
+    display:flex;
+justify-content: space-evenly;
+padding-top: 65px;
+align-items: center;
+
+}
+.right{
+    width: 440px;
+    height: 440px;
+    background-image: url('file:///C:/Users/AMEY%20PASHTE/Desktop/Restaurant%20website/food.jpg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right::before{
+    width: 430px;
+    height: 430px;
+    border: 2px solid white;
+    content: '';
+    position: absolute;
+    border-radius: 430px;
+}
+/***************heading left*********************/
+.left p:nth-child(1){
+   color:black;
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-style: italic;
+}
+.left h1{
+    font-size: 50px;
+    color: black;
+
+}
+.left p:nth-child(3){
+    color: brown;
+    font-size: 30px;
+    font-style: italic;
+}
+.left button{
+    width: 150px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 20px;
+    border: 2px solid black;
+    background-color: transparent;
+    color: black;
+    margin: 20px 0px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.left button:hover{
+    background-color: black;
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+/**************SocialMedia******************/
+.SocialMedia{
+    position: absolute;
+    right: 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    width: 40px;
+    height: 200px;
+    background-color: white;
+    font-size: 25px;
+}
+.SocialMedia i :hover{
+    color: orange;
+}
+
+
+/**************bottom section******************/
+#Food1,#Food2{
+    background-size: cover;
+    width: 100px; 
+    height: 100px; 
+    border-radius: 50%;
+    margin: 0px 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex: 0 0 100px; 
+    cursor: pointer;
+}
+#Food1{
+background-image: url('file:///C:/Users/AMEY%20PASHTE/Desktop/Restaurant%20website/food.jpg.jpg');
+}
+
+#Food2{
+    background-image: url('file:///C:/Users/AMEY%20PASHTE/Desktop/Restaurant%20website/Food2.jpg.jpg');
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: left;
+    gap: 0px;
+    margin-bottom: 20px;
+    margin-left: 10%;
+
+}
+
+/*********** Featured Recipes Section ***********/
+.extra-recipes {
+    background: rgba(255,255,255,0.85);
+    padding: 40px 0 60px 0;
+    margin-top: 40px;
+}
+
+.extra-recipes h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #b94e2f;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.wrap {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.simple-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.recipe {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    padding: 22px 18px 18px 18px;
+    width: 240px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.recipe:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 28px rgba(185,78,47,0.13);
+}
+.recipe img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.recipe h4 {
+    font-size: 1.15rem;
+    color: #b94e2f;
+    margin-bottom: 8px;
+    text-align: center;
+}
+.recipe p {
+    color: #444;
+    font-size: 0.98rem;
+    text-align: center;
+    margin: 0;
+}

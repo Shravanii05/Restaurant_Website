@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Restaurant Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="javascript.js"></script>
+</head>
+<body>
+    <div class="top">
+        <div class="logo">Foodie's Paradise</div>
+        <div class="nav">
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Location</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="search">
+            <i class="fa-solid fa-search"></i>
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+
+    <div class="heading">
+        <div class="left">
+            <p>Are You Hungry?</p>
+            <h1>Delicious Food Awaits</h1>
+            <p>Let Start to order food now</p>
+            <button onclick="document.getElementById('recipes').scrollIntoView({behavior: 'smooth'})">Check Our Menu</button>
+        </div>
+
+        <div class="right" id="Food"></div>
+
+        <div class="SocialMedia">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+    </div>
+
+    <div class="bottom">
+        <div class="menu">
+            <div id="Food1"></div>
+            <div id="Food2"></div>
+        </div>
+    </div>
+
+        <section class="extra-recipes" id="recipes">
+            <div class="wrap">
+                <h2>Quick & Tasty Recipes</h2>
+                <div class="simple-cards">
+                    <div class="recipe">
+                        <img src="C:\Users\AMEY PASHTE\Desktop\Restaurant website\pasta.jpg" alt="Spicy tomato pasta" />
+                        <h4>Spicy Tomato Pasta</h4>
+                        <p>Roasted tomatoes, garlic and basil — ready in 20 minutes.</p>
+                    </div>
+
+                    <div class="recipe">
+                        <img src="C:\Users\AMEY PASHTE\Desktop\Restaurant website\chickensalad.jpg" alt="Grilled chicken salad" />
+                        <h4>Grilled Chicken Salad</h4>
+                        <p>Charred chicken, fresh greens and a citrus dressing.</p>
+                    </div>
+
+                    <div class="recipe">
+                        <img src="C:\Users\AMEY PASHTE\Desktop\Restaurant website\vegcurry.jpg" alt="Vegetable curry bowl" />
+                        <h4>Vegetable Curry Bowl</h4>
+                        <p>Comforting curry with seasonal vegetables and rice.</p>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+
+</body>
+</html>
